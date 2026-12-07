@@ -27,6 +27,11 @@
         <li><a href="https://github.com/leovolving">GitHub</a></li>
       </ul>
     </main>
-    <footer><span>&copy; 2025 Leo Yockey</span></footer>
+    <footer><span>&copy; <span id="copyright-year"></span> Leo Yockey</span></footer>
+    <script>
+      const span = document.getElementById("copyright-year");
+      const currentYear = new Date().getFullYear();
+      span.innerText = currentYear;
+    </script>
   </body>
 </html>
